@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Kevin Hotel</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>KEVIN HOTEL</h1>
+        <p>Comfort • Luxury • Peace</p>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#rooms">Rooms</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- HOME -->
+    <section id="home" class="section">
+        <h2>Welcome to Kevin Hotel</h2>
+        <p>Your comfort is our priority.</p>
+        <button onclick="bookNow()">Book Now</button>
+    </section>
+
+    <!-- ROOMS -->
+    <section id="rooms" class="section">
+        <h2>Our Rooms</h2>
+        <div class="rooms">
+            <div class="room">Standard Room</div>
+            <div class="room">Deluxe Room</div>
+            <div class="room">Executive Suite</div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+        <h2>About Us</h2>
+        <p>Kevin Hotel offers affordable luxury with top-class service.</p>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+        <h2>Contact Us</h2>
+        <p>📞 Phone: 0700 000 000</p>
+        <p>📧 Email: kevinhotel@gmail.com</p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Kevin Hotel. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
